@@ -1,0 +1,83 @@
+.container {
+  --text: #0f172a;
+  --muted: #64748b;
+  --red: #ef4444;
+  --green: #22c55e;
+  --gray: #6b7280;
+
+  width: min(520px, 92vw);
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 12px;
+  background: #fff;
+  color: var(--text);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.counterSession {
+  text-align: center;
+  display: grid;
+  gap: 6px;
+}
+
+.counterSession h1 {
+  margin: 0;
+  line-height: 1;
+  font-size: clamp(40px, 8vw, 72px);
+  font-weight: 800;
+}
+
+.counterSession span {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.controlButton {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.controlButton button {
+  appearance: none;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  font-weight: 700;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 120ms ease, filter 120ms ease, box-shadow 120ms ease;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.controlButton button:hover {
+  transform: translateY(-1px);
+  filter: brightness(0.98);
+}
+
+.controlButton button:active {
+  transform: translateY(0);
+  filter: brightness(0.94);
+}
+
+.controlButton button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* màu nút theo class */
+.negative {
+  background: var(--red);
+}
+.zero {
+  background: var(--gray);
+}
+.positive {
+  background: var(--green);
+}
